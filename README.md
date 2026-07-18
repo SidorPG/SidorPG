@@ -1,23 +1,29 @@
 ## Hi there 👋, I'm Pavel
 
-<!--
-**SidorPG/SidorPG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # About Me
 
 🔭 Fullstack Developer specializing in **.NET 8 (C#)** and **Vue 3 (TypeScript)**.
 Focused on building scalable, maintainable applications using modern architecture and clean code principles.
+
+---
+
+## 📦 Featured
+
+### [dotnet-architecture-patterns](https://github.com/SidorPG/dotnet-architecture-patterns)
+Ten backend patterns extracted from a production .NET 8 system — used together in a single end-to-end flow:
+
+| # | Pattern | What it solves |
+|---|---------|----------------|
+| 1 | **Result Pattern** | Business failures as values, not exceptions |
+| 2 | **Domain Entity + Factory** | Invariant enforcement, private constructor, domain events |
+| 3 | **CQRS + MediatR Pipeline** | Auth → Validation → DomainException behaviors |
+| 4 | **DomainException Behavior** | Aggregate guard violations → `Result.Failure` without try/catch in handlers |
+| 5 | **Strongly-Typed IDs** | Compile-time type safety; auto EF converters + OpenAPI schema |
+| 6 | **Process Manager** | Cross-aggregate orchestration with a state machine |
+| 7 | **Transactional Outbox** | Durable domain events — same DB transaction as business data |
+| 8 | **EF Core Interceptor Chain** | Soft-delete, audit stamps, outbox write — each a single-responsibility interceptor |
+| 9 | **Global Query Filter + TPH guard** | Soft-delete filter across all entities; TPH hierarchy handled correctly |
+| 10 | **Zero-Attribute Auth Convention** | `IActionModelConvention` wires `[Authorize]` from the command record — no attributes in controllers |
 
 ---
 
