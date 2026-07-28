@@ -46,6 +46,7 @@ Ten backend patterns extracted from a production .NET 8 system — used together
 * **Language & Framework:** C#, .NET 8, ASP.NET Core Web API
 * **Architecture:**
 
+  * MassTransit (RabbitMQ \ Postgres Outbox)
   * CQRS (MediatR)
   * Vertical Slice Architecture
   * Result pattern (functional error handling)
@@ -73,7 +74,8 @@ Ten backend patterns extracted from a production .NET 8 system — used together
   * PDF: PdfSharpCore
   * Excel: ClosedXML, XSLT
 * **API Documentation:** Swagger (OpenAPI)
-* **Testing:** xUnit (unit & integration)
+* **Testing:**
+  * xUnit, Testcontainers (automated database * infrastructure integration testing)
 
 ---
 
